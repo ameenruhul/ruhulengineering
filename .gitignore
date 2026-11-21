@@ -1,0 +1,16 @@
+node_modules/
+.next/
+out/
+.env*
+!.env.example
+.tools/
+.research/
+playwright-report/
+test-results/
+public/images/uploads/*
+!public/images/uploads/.gitkeep
+
+# Local QA captures and compiler caches
+artifacts/screenshots/
+*.tsbuildinfo
+.DS_Store
