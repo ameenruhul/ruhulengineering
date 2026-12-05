@@ -7,5 +7,5 @@
 @media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}*,*::before,*::after{transition:none!important;animation:none!important}.story-link:hover .editorial-photo{transform:none}}
 
 /* Preserve the supplied artwork; hide only the image's empty vertical margins. */
-.brand-mark{display:block;position:relative;width:360px;max-width:100%;aspect-ratio:2172/380;overflow:hidden}.brand-logo{position:absolute;top:50%;left:0;transform:translateY(-50%);width:100%;height:auto}.wordmark{display:block;min-width:0}.footer-wordmark{align-self:start;justify-self:start;min-width:0}.footer-wordmark .brand-mark{width:320px}
+.brand-mark{display:block;position:relative;width:360px;max-width:100%;aspect-ratio:1351/210;overflow:hidden;mix-blend-mode:multiply}.brand-logo{position:absolute;top:50%;left:0;transform:translateY(-57.3%);width:100%;height:auto}.wordmark{display:block;min-width:0}.footer-wordmark{align-self:start;justify-self:start;min-width:0}.footer-wordmark .brand-mark{width:320px}
 @media(max-width:700px){.wordmark .brand-mark{width:240px}.footer-wordmark{grid-column:1/-1}.footer-wordmark .brand-mark{width:320px}}
